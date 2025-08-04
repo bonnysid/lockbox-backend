@@ -1,0 +1,15 @@
+import { User } from 'src/modules/user/entities';
+
+export class UserDto {
+  id: string;
+  username: string;
+  createdAt: Date;
+  updatedAt: Date;
+
+  constructor(user: User) {
+    this.id = user.id;
+    this.username = user.username;
+    this.createdAt = user.createdAt;
+    this.updatedAt = user.createdAt;
+  }
+}
